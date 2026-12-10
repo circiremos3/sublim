@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Palette Quiet Luxury / Architecture Alpine */
+  --color-plaster: #FAF9F6;
+  --color-stone-surface: #F2EFE9;
+  --color-surface: #F2EFE9;
+  --color-anthracite: #141619;
+  --color-bronze: #B68D40;
+  --color-bronze-hover: #9E7832;
+  --color-slate-arch: #2C3539;
+  --color-whatsapp: #1D9A54;
+  --color-whatsapp-hover: #168044;
+  --color-hairline: #E5E0D8;
+  --color-hairline-dark: rgba(250, 249, 246, 0.14);
+  --color-muted: #5C6268;
+
+  /* Typographie */
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-heading: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --bg-plaster: #FAF9F6;
+  --bg-surface: #F2EFE9;
+  --text-anthracite: #141619;
+  --text-muted: #5C6268;
+  --accent-bronze: #B68D40;
+  --accent-bronze-hover: #9E7832;
+  --surface-slate: #2C3539;
+  --accent-whatsapp: #1D9A54;
+  --accent-whatsapp-hover: #168044;
+  --border-hairline: #E5E0D8;
+  --border-hairline-dark: rgba(250, 249, 246, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-plaster);
+    color: var(--text-anthracite);
+  }
+
+  body {
+    background-color: var(--bg-plaster);
+    color: var(--text-anthracite);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: rgba(182, 141, 64, 0.24);
+    color: #141619;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-bronze);
+    outline-offset: 2px;
+  }
+}
+
+/* Lignes architecturales 1px & utilitaires subtils */
+.hairline-border {
+  border: 1px solid var(--border-hairline);
+}
+
+.hairline-border-dark {
+  border: 1px solid var(--border-hairline-dark);
+}
+
+.hairline-divider {
+  border-color: var(--border-hairline);
+}
+
+.font-display-serif {
+  font-family: var(--font-serif);
+}
+
+/* Scrollbar discrète */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-plaster);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CFC8BC;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-bronze);
+}

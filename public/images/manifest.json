@@ -1,0 +1,367 @@
+{
+  "generatedAt": "2026-12-10T09:33:00Z",
+  "sources": {
+    "primaryWix": "https://sublimpeinture.wixsite.com/my-site-1",
+    "backupWix": "https://sublimpeinture.wixsite.com/sublimpeinture",
+    "pagesCrawled": 30,
+    "uniqueCompanyAssetsDiscovered": 228,
+    "selectedHighResAssets": 21
+  },
+  "company": {
+    "name": "SUBLIM' PEINTURE",
+    "legalName": "SAS SUBLIM'PEINTURE",
+    "legalForm": "SAS",
+    "shareCapital": "1 000 €",
+    "founder": "Ferdi Nayki",
+    "foundedYear": 2008,
+    "siren": "504 239 245",
+    "siret": "504 239 245 00047",
+    "rcs": "RCS Annecy 504 239 245",
+    "vatNumber": "FR31 504239245",
+    "phoneMobile": "+33 6 89 90 45 46",
+    "phoneMobileDisplay": "06 89 90 45 46",
+    "phoneLandline": "+33 4 50 46 20 99",
+    "phoneLandlineDisplay": "04 50 46 20 99",
+    "whatsapp": "33689904546",
+    "email": "contact@sublimpeinture.fr",
+    "address": {
+      "street": "281 Route de l'Aiglière, ZA Dessus le Fier",
+      "postalCode": "74370",
+      "city": "Argonay",
+      "country": "France",
+      "full": "281 Route de l'Aiglière, ZA Dessus le Fier, 74370 Argonay"
+    },
+    "instagram": "https://www.instagram.com/sublim.peinture/",
+    "hours": {
+      "summary": "Lun. – Ven. : 8h00 – 12h00 / 14h00 – 17h00",
+      "slots": [
+        { "days": "Lundi – Vendredi", "hours": "08h00 – 12h00 / 14h00 – 17h00" },
+        { "days": "Samedi & Dimanche", "hours": "Fermé" }
+      ]
+    },
+    "serviceZones": ["Haute-Savoie", "Savoie", "Pays de Gex", "Ain"],
+    "certifications": [
+      "Détentrice de la carte professionnelle de la Chambre de Métiers et de l'Artisanat d'Annecy",
+      "Assurée par ARÉAS DOMMAGES (RC Pro & Garantie Décennale)"
+    ],
+    "partners": [
+      "Seigneurie Gauthier",
+      "PRB (Produits de Revêtement du Bâtiment)",
+      "Chausson Matériaux",
+      "PES Diffusion (Peintures & Sols)"
+    ],
+    "tagline": "Pour vos projets uniques",
+    "aboutText": "L'entreprise SUBLIM' PEINTURE a été créée en 2008 par Ferdi Nayki. Notre entreprise a évolué tant en effectif qu'en envergure de chantier. Notre expertise et notre savoir-faire nous ont permis de réaliser de beaux projets, des résidences privées aux copropriétés, équipements publics et promotions immobilières. Spécialisée dans la peinture intérieure et extérieure en bâtiment, l'isolation thermique par l'extérieur (I.T.E.), le ravalement de façade (enduits hydrauliques, R.P.E., gratté, taloché), la pose de parquet, la décoration murale (stucco, papier peint, toile de verre) et la lasure, notre équipe intervient en neuf comme en rénovation en Haute-Savoie, Savoie et Pays de Gex.",
+    "serviceDescriptions": {
+      "peinture-interieure": "Peintures intérieures mate, velours, satinée et acrylique, papier peint, toile de verre, finition gouttelette et stucco vénitien.",
+      "peinture-exterieure-facade": "Peintures extérieures et ravalement de façade : enduits monocouches hydrauliques (rustique, écrasé, taloché, gratté), R.P.E. et lasures.",
+      "isolation-exterieure-ite": "Isolation Thermique par l'Extérieur (I.T.E.) avec finition enduit hydraulique, R.P.E. ou R.M.E. pour maisons individuelles et bâtiments collectifs.",
+      "pose-parquet": "Pose de revêtements de sol et parquets chêne massif ou contrecollé, finitions d'escaliers et boiseries intérieures.",
+      "lasure-boiseries": "Lasure haute protection et traitement durable des boiseries extérieures, bardages bois, avant-toits et terrasses en climat alpin."
+    },
+    "recentNamedProjects": [
+      "Le Signal — Meythet",
+      "Cœur Nangy — Nangy",
+      "Les Muzes d'Allonzier-la-Caille — Îlot Olympe",
+      "Marquisats — Annecy",
+      "Résidence Le Ronsard — Annecy",
+      "Résidence Côté Nature — Rumilly",
+      "Résidence Jardin V — Haute-Savoie",
+      "Villa Bellevue — Haute-Savoie",
+      "Bureaux — 74600 Seynod",
+      "Gymnase — 74490 Saint-Jeoire"
+    ],
+    "testimonials": [
+      {
+        "author": "Asim Tuncer",
+        "source": "Google Maps",
+        "quote": "Entreprise de peinture qu'il vous faut. À l'écoute complète du client, professionnels dans leur attitude et très justes dans leurs conseils. Ils nous ont délivré un travail de grande qualité à une vitesse incroyable. Je ne peux que les recommander pour tous vos travaux."
+      },
+      {
+        "author": "Zahir C",
+        "source": "Google Maps",
+        "quote": "Entreprise peinture intérieure extérieure, neuf et rénovation. Très bon accueil, équipe très compétente et sérieuse."
+      },
+      {
+        "author": "Vincent Aurinot",
+        "source": "Google Maps",
+        "quote": "Travail de qualité, prise de RDV et communication avec l'entreprise impeccable, je recommande."
+      }
+    ],
+    "verifiedDifferencesVsBaseline": [
+      "Les deux sites Wix live affichent le téléphone fixe du bureau : 04 50 46 20 99 (le mobile 06 89 90 45 46 est confirmé sur la bâche de chantier réelle de SUBLIM' PEINTURE présente sur le site, avec mention 'Port : 06 89 90 45 46 / Fix : 04 50 46 20 99'). Aucun bouton WhatsApp n'est affiché sur les anciens sites Wix.",
+      "Horaires officiels vérifiés sur my-site-1 : Lun. - Ven., 8h - 12h et 14h - 17h (fermé le week-end).",
+      "Mentions légales vérifiées sur my-site-1 : SAS au capital de 1 000 €, RCS 504 239 245, TVA intracommunautaire FR31 504239245, président Ferdi NAYKI.",
+      "Assurance et qualification vérifiées sur sublimpeinture/qui-sommes-nous : Carte professionnelle de la Chambre de Métiers et de l'Artisanat d'Annecy, assurée par ARÉAS DOMMAGES.",
+      "Email contact@sublimpeinture.fr, adresse 281 Route de l'Aiglière ZA Dessus le Fier 74370 Argonay, et Instagram https://www.instagram.com/sublim.peinture/ sont 100 % confirmés."
+    ]
+  },
+  "logo": {
+    "path": "/images/scraped/logo.png",
+    "width": 1032,
+    "height": 346,
+    "alt": "Logo officiel SUBLIM' PEINTURE",
+    "note": "Logo officiel transparent extrait de my-site-1 (style relief rouge/vert). Compatible avec Header.tsx ou remplaçable par le monogramme architectural SP si le header Quiet Luxury reste monochrome."
+  },
+  "hero": {
+    "path": "/images/scraped/facade-1.jpg",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Résidence contemporaine réalisée par SUBLIM' PEINTURE — Ravalement de façade bi-ton blanc minéral et anthracite en Haute-Savoie",
+    "source": "scraped-wix-my-site-1"
+  },
+  "about": {
+    "path": "/images/scraped/parquet-1.jpg",
+    "width": 1500,
+    "height": 2000,
+    "alt": "Finition intérieure haut de gamme et pose de parquet chêne naturel en mezzanine par SUBLIM' PEINTURE",
+    "source": "scraped-wix-sublimpeinture"
+  },
+  "beforeAfter": {
+    "before": {
+      "path": "/images/scraped/avant-facade.jpg",
+      "label": "Avant — Béton brut",
+      "alt": "Façade en béton brut avant intervention et mise en peinture de SUBLIM' PEINTURE — Résidence Jardin V",
+      "width": 1920,
+      "height": 1080
+    },
+    "after": {
+      "path": "/images/scraped/facade-1.jpg",
+      "label": "Après — Finition bi-ton",
+      "alt": "Même résidence achevée avec enduit taloché blanc minéral et façade anthracite par SUBLIM' PEINTURE",
+      "width": 1920,
+      "height": 1080
+    },
+    "note": "Paire 100 % authentique issue du même programme immobilier (Résidence Jardin V, Haute-Savoie) photographié avant et après ravalement par SUBLIM' PEINTURE."
+  },
+  "projects": [
+    {
+      "id": "facade-jardin-v",
+      "file": "facade-1.jpg",
+      "path": "/images/scraped/facade-1.jpg",
+      "width": 1920,
+      "height": 1080,
+      "category": "Façade & Extérieur",
+      "title": "Résidence Jardin V — Ravalement bi-ton",
+      "location": "Bassin annécien, Haute-Savoie (74)",
+      "description": "Enduit monocouche taloché blanc minéral et contraste anthracite mat sur une résidence contemporaine à terrasses panoramiques.",
+      "featured": true
+    },
+    {
+      "id": "interieur-piece-de-vie",
+      "file": "interieur-1.jpg",
+      "path": "/images/scraped/interieur-1.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Intérieur",
+      "title": "Pièce de vie & cuisine contemporaine",
+      "location": "Annecy, Haute-Savoie (74)",
+      "description": "Préparation complète des supports, peinture acrylique mate veloutée sur murs et plafonds, mise en valeur des volumes et boiseries.",
+      "featured": true
+    },
+    {
+      "id": "parquet-mezzanine-chene",
+      "file": "parquet-1.jpg",
+      "path": "/images/scraped/parquet-1.jpg",
+      "width": 1500,
+      "height": 2000,
+      "category": "Parquet",
+      "title": "Parquet chêne naturel & mezzanine",
+      "location": "Annecy, Haute-Savoie (74)",
+      "description": "Pose soignée de parquet en chêne naturel lames larges, raccordement sur garde-corps verre/métal et peinture mate blanche des murs.",
+      "featured": true
+    },
+    {
+      "id": "lasure-terrasse-bardage",
+      "file": "lasure-1.jpg",
+      "path": "/images/scraped/lasure-1.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Lasure & Boiseries",
+      "title": "Bardage claire-voie & terrasse bois",
+      "location": "Bassin annécien, Haute-Savoie (74)",
+      "description": "Traitement et lasure haute durabilité sur bardage bois à claire-voie, sous-faces et menuiseries extérieures exposées au climat alpin.",
+      "featured": true
+    },
+    {
+      "id": "ite-collectif-bi-ton",
+      "file": "ite-1.jpg",
+      "path": "/images/scraped/ite-1.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "I.T.E.",
+      "title": "Isolation Thermique par l'Extérieur — Collectif",
+      "location": "Haute-Savoie (74)",
+      "description": "Mise en œuvre complète d'un système I.T.E. avec trame armée et finition enduit minéral multi-tons (ocre doux, pierre claire et gris ardoise).",
+      "featured": true
+    },
+    {
+      "id": "interieur-escalier-ronsard",
+      "file": "interieur-3.jpg",
+      "path": "/images/scraped/interieur-3.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Intérieur",
+      "title": "Résidence Le Ronsard — Cage d'escalier",
+      "location": "Annecy, Haute-Savoie (74)",
+      "description": "Enduisage de précision et peinture mate haute résistance conçue pour les lumières rasantes dans les parties communes résidentielles.",
+      "featured": true
+    },
+    {
+      "id": "facade-residence-bois-platre",
+      "file": "facade-2.jpg",
+      "path": "/images/scraped/facade-2.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Façade & Extérieur",
+      "title": "Programme résidentiel — Enduit & bois",
+      "location": "Grand Annecy, Haute-Savoie (74)",
+      "description": "Ravalement minéral gris clair et finition protectrice des habillages bois sur un ensemble immobilier paysager.",
+      "featured": false
+    },
+    {
+      "id": "facade-allee-residentielle",
+      "file": "facade-3.jpg",
+      "path": "/images/scraped/facade-3.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Façade & Extérieur",
+      "title": "Résidence contemporaine — Façades & balcons",
+      "location": "Meythet / Annecy, Haute-Savoie (74)",
+      "description": "Revêtement de façade durable haute tenue aux UV et intempéries, harmonisé avec les garde-corps bois et aluminium.",
+      "featured": false
+    },
+    {
+      "id": "facade-villa-faura",
+      "file": "facade-4.jpg",
+      "path": "/images/scraped/facade-4.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Façade & Extérieur",
+      "title": "Villa contemporaine — Enduit minéral",
+      "location": "Argonay / Haute-Savoie (74)",
+      "description": "Enduit extérieur ton pierre chaude avec découpe nette autour des bandeaux et menuiseries anthracite d'une maison individuelle.",
+      "featured": false
+    },
+    {
+      "id": "facade-cote-nature-rumilly",
+      "file": "facade-5.jpg",
+      "path": "/images/scraped/facade-5.jpg",
+      "width": 2000,
+      "height": 1630,
+      "category": "Façade & Extérieur",
+      "title": "Résidence Côté Nature — Enduit gratté",
+      "location": "Rumilly, Haute-Savoie (74)",
+      "description": "Application d'enduit monocouche gratté bi-ton terre cuite et sable clair sur logements collectifs neufs.",
+      "featured": false
+    },
+    {
+      "id": "interieur-salon-anthracite",
+      "file": "interieur-2.jpg",
+      "path": "/images/scraped/interieur-2.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Intérieur",
+      "title": "Salon lumineux & mur d'accent noir mat",
+      "location": "Bassin annécien, Haute-Savoie (74)",
+      "description": "Peinture décorative profonde noir mat sans reprise, contrastée par des plafonds blanc pur et poutres bois lasurées.",
+      "featured": false
+    },
+    {
+      "id": "interieur-bureaux-seynod",
+      "file": "interieur-4.jpg",
+      "path": "/images/scraped/interieur-4.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Intérieur",
+      "title": "Espace d'accueil & bureaux professionnels",
+      "location": "Seynod, 74600 Annecy",
+      "description": "Mise en peinture de locaux tertiaires avec finition soignée sur cloisons, poteaux et mur d'accueil texturé.",
+      "featured": false
+    },
+    {
+      "id": "interieur-gymnase-saint-jeoire",
+      "file": "interieur-5.jpg",
+      "path": "/images/scraped/interieur-5.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Intérieur",
+      "title": "Gymnase municipal — Peinture grande hauteur",
+      "location": "Saint-Jeoire, Haute-Savoie (74)",
+      "description": "Chantier de collectivité : peinture technique grande hauteur sur parois et charpente métallique au-dessus du bardage acoustique.",
+      "featured": false
+    },
+    {
+      "id": "interieur-papier-peint-jardin-v",
+      "file": "interieur-6.jpg",
+      "path": "/images/scraped/interieur-6.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Intérieur",
+      "title": "Circulation résidentielle & papier peint décoratif",
+      "location": "Haute-Savoie (74)",
+      "description": "Pose de revêtement mural texturé haute résistance, raccords invisibles et laquage satiné des portes palières.",
+      "featured": false
+    },
+    {
+      "id": "interieur-stucco-villa-bellevue",
+      "file": "interieur-7.jpg",
+      "path": "/images/scraped/interieur-7.jpg",
+      "width": 1500,
+      "height": 2000,
+      "category": "Intérieur",
+      "title": "Villa Bellevue — Stucco vénitien artisanal",
+      "location": "Haute-Savoie (74)",
+      "description": "Enduit décoratif minéral appliqué à la spatule en plusieurs passes pour un effet marbré chaleureux et lumineux.",
+      "featured": false
+    },
+    {
+      "id": "ite-rpe-collectif",
+      "file": "ite-2.jpg",
+      "path": "/images/scraped/ite-2.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "I.T.E.",
+      "title": "I.T.E. finition R.P.E. — Programme collectif",
+      "location": "Haute-Savoie (74)",
+      "description": "Isolation thermique extérieure performante avec revêtement plastique épais (R.P.E.) bicolore pour un confort thermique durable.",
+      "featured": false
+    },
+    {
+      "id": "ite-application-artisanale",
+      "file": "ite-3.jpg",
+      "path": "/images/scraped/ite-3.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "I.T.E.",
+      "title": "Application façade & protection soignée",
+      "location": "Haute-Savoie (74)",
+      "description": "Savoir-faire sur chantier par les artisans SUBLIM' PEINTURE : masquage rigoureux des boiseries et application uniforme en hauteur.",
+      "featured": false
+    },
+    {
+      "id": "parquet-escalier-chene-ardoise",
+      "file": "parquet-2.jpg",
+      "path": "/images/scraped/parquet-2.jpg",
+      "width": 1500,
+      "height": 2000,
+      "category": "Parquet",
+      "title": "Escalier chêne massif & mur ardoise",
+      "location": "Haute-Savoie (74)",
+      "description": "Harmonie architecturale entre marches en chêne massif, parement ardoise et peinture intérieure mate de haute finition.",
+      "featured": false
+    },
+    {
+      "id": "lasure-chalet-contemporain",
+      "file": "lasure-2.jpg",
+      "path": "/images/scraped/lasure-2.jpg",
+      "width": 2000,
+      "height": 1500,
+      "category": "Lasure & Boiseries",
+      "title": "Chalet contemporain — Lasure & ravalement",
+      "location": "Haute-Savoie (74)",
+      "description": "Protection par lasure satinée des bardages, balcons et avant-toits en bois associée à un ravalement minéral clair.",
+      "featured": false
+    }
+  ]
+}

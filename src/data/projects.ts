@@ -53,11 +53,14 @@ export interface BeforeAfterPair {
 }
 
 /**
- * Logo officiel conservé dans `/images/scraped/logo.png` (1032×346).
- * Volontairement laissé à `null` pour conserver le monogramme architectural
- * monochrome « SP » dans l'en-tête et le pied de page Quiet Luxury.
+ * Logo officiel SUBLIM' PEINTURE (PNG transparent haute définition recadré 832×324).
  */
-export const SITE_LOGO: SiteVisualAsset | null = null;
+export const SITE_LOGO: SiteVisualAsset | null = {
+  path: "/images/scraped/logo.png",
+  width: 832,
+  height: 324,
+  alt: "Logo officiel SUBLIM' PEINTURE — Annecy",
+};
 
 /**
  * Visuel Hero : Résidence contemporaine réelle réalisée par SUBLIM' PEINTURE

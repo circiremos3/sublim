@@ -98,10 +98,10 @@
   },
   "logo": {
     "path": "/images/scraped/logo.png",
-    "width": 1032,
-    "height": 346,
-    "alt": "Logo officiel SUBLIM' PEINTURE",
-    "note": "Logo officiel transparent extrait de my-site-1 (style relief rouge/vert). Compatible avec Header.tsx ou remplaçable par le monogramme architectural SP si le header Quiet Luxury reste monochrome."
+    "width": 832,
+    "height": 324,
+    "alt": "Logo officiel SUBLIM' PEINTURE — Annecy",
+    "note": "Logo officiel SUBLIM' PEINTURE détouré sur fond transparent et recadré avec 6px de marge propre (832×324)."
   },
   "hero": {
     "path": "/images/scraped/facade-1.jpg",

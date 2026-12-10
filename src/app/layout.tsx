@@ -111,6 +111,7 @@ function buildLocalBusinessJsonLd() {
     legalName: siteConfig.legalName,
     description: siteConfig.subtitle,
     url: siteConfig.siteUrl,
+    logo: `${siteConfig.siteUrl}/images/scraped/logo.png`,
     image: `${siteConfig.siteUrl}/images/scraped/facade-1.jpg`,
     telephone: siteConfig.phoneDisplay,
     email: siteConfig.email,

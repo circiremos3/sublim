@@ -82,36 +82,37 @@ export function Header() {
         {t.skipToMain}
       </a>
 
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-2 px-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-2 px-3 sm:px-6 lg:px-5 xl:px-8">
         {/* Brand mark */}
         <a
           href="#top"
           onClick={() => setMobileOpen(false)}
-          className="group flex min-w-0 items-center gap-2.5 focus-visible:outline-none sm:gap-3.5"
+          className="group flex shrink-0 items-center gap-3 focus-visible:outline-none"
           aria-label={t.backToTopAria}
         >
           {logoAsset ? (
             <>
-              <div className="relative flex h-9 items-center sm:h-10">
+              <span className="sr-only">{siteConfig.companyName}</span>
+              <div className="relative flex items-center">
                 <Image
                   src={logoAsset.path}
                   alt={logoAsset.alt || siteConfig.companyName}
                   width={logoAsset.width}
                   height={logoAsset.height}
                   priority
-                  className="h-8 w-auto max-w-[96px] object-contain sm:h-9 sm:max-w-[112px]"
+                  className="h-9 w-auto max-w-[136px] object-contain sm:h-11 sm:max-w-[168px] lg:h-10 lg:max-w-[140px] xl:h-12 xl:max-w-[180px]"
                 />
               </div>
               <span
                 aria-hidden="true"
-                className="hidden h-7 w-px bg-hairline sm:block"
+                className="hidden h-7 w-px bg-hairline xl:block"
               />
-              <div className="flex min-w-0 flex-col">
-                <span className="truncate font-heading text-[12px] font-semibold uppercase tracking-[0.14em] text-anthracite transition-colors group-hover:text-bronze sm:text-sm sm:tracking-[0.18em]">
-                  {siteConfig.companyName}
+              <div className="hidden flex-col leading-tight xl:flex">
+                <span className="font-heading text-[10px] font-semibold uppercase tracking-[0.2em] text-anthracite/85">
+                  {t.tagline.split("•")[0]?.trim() || "Annecy"}
                 </span>
-                <span className="truncate text-[9px] font-medium uppercase tracking-[0.16em] text-muted sm:text-[10px] sm:tracking-[0.22em]">
-                  {t.tagline}
+                <span className="mt-0.5 font-heading text-[10px] font-semibold uppercase tracking-[0.2em] text-bronze">
+                  {t.tagline.split("•")[1]?.trim() || t.tagline}
                 </span>
               </div>
             </>
@@ -141,13 +142,13 @@ export function Header() {
         {/* Desktop navigation */}
         <nav
           aria-label={t.navAria}
-          className="hidden items-center gap-6 lg:flex xl:gap-8"
+          className="hidden items-center gap-3.5 lg:flex xl:gap-7"
         >
           {navLinks.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="group relative whitespace-nowrap py-2 font-heading text-xs font-medium uppercase tracking-[0.14em] text-anthracite/85 transition-colors hover:text-anthracite"
+              className="group relative whitespace-nowrap py-2 font-heading text-[11px] font-medium uppercase tracking-[0.08em] text-anthracite/85 transition-colors hover:text-anthracite xl:text-xs xl:tracking-[0.14em]"
             >
               {item.label}
               <span
@@ -159,7 +160,7 @@ export function Header() {
         </nav>
 
         {/* Right actions: Language switcher + WhatsApp + CTA + Mobile toggle */}
-        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 xl:gap-2.5">
           {/* Desktop / Tablet Quiet Luxury FR | EN Switcher */}
           <div
             role="group"
@@ -167,7 +168,7 @@ export function Header() {
             className="hidden items-center border border-hairline bg-stone-surface/80 p-0.5 sm:inline-flex"
           >
             <Globe
-              className="ml-2 mr-1.5 h-3.5 w-3.5 text-bronze"
+              className="ml-2 mr-1.5 hidden h-3.5 w-3.5 text-bronze xl:block"
               aria-hidden="true"
             />
             <button
@@ -176,7 +177,7 @@ export function Header() {
               aria-pressed={locale === "fr"}
               aria-label={t.switchToFr}
               onClick={() => setLocale("fr")}
-              className={`px-2 py-1.5 font-heading text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 ${
+              className={`px-1.5 py-1.5 font-heading text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors duration-200 xl:px-2 xl:text-[11px] xl:tracking-[0.14em] ${
                 locale === "fr"
                   ? "bg-anthracite text-plaster"
                   : "text-anthracite/70 hover:text-anthracite"
@@ -191,7 +192,7 @@ export function Header() {
               aria-pressed={locale === "en"}
               aria-label={t.switchToEn}
               onClick={() => setLocale("en")}
-              className={`px-2 py-1.5 font-heading text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 ${
+              className={`px-1.5 py-1.5 font-heading text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors duration-200 xl:px-2 xl:text-[11px] xl:tracking-[0.14em] ${
                 locale === "en"
                   ? "bg-anthracite text-plaster"
                   : "text-anthracite/70 hover:text-anthracite"
@@ -244,14 +245,14 @@ export function Header() {
             rel="noopener noreferrer"
             aria-label={t.whatsappAria}
             title={t.whatsappTitle}
-            className="inline-flex h-9 w-9 items-center justify-center border border-[#1D9A54]/30 bg-[#1D9A54]/10 text-[#1D9A54] transition-all duration-300 hover:border-[#1D9A54] hover:bg-[#1D9A54] hover:text-white sm:h-10 sm:w-10"
+            className="inline-flex h-9 w-9 items-center justify-center border border-[#1D9A54]/30 bg-[#1D9A54]/10 text-[#1D9A54] transition-all duration-300 hover:border-[#1D9A54] hover:bg-[#1D9A54] hover:text-white xl:h-10 xl:w-10"
           >
-            <WhatsAppIcon className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
+            <WhatsAppIcon className="h-4 w-4 xl:h-[18px] xl:w-[18px]" />
           </a>
 
           <a
             href="#devis"
-            className="hidden items-center gap-2 whitespace-nowrap border border-anthracite bg-anthracite px-4 py-2.5 font-heading text-xs font-semibold uppercase tracking-[0.14em] text-plaster transition-colors duration-300 hover:border-bronze hover:bg-bronze sm:inline-flex xl:px-5"
+            className="hidden items-center gap-1.5 whitespace-nowrap border border-anthracite bg-anthracite px-3 py-2.5 font-heading text-[11px] font-semibold uppercase tracking-[0.1em] text-plaster transition-colors duration-300 hover:border-bronze hover:bg-bronze sm:inline-flex xl:gap-2 xl:px-5 xl:text-xs xl:tracking-[0.14em]"
           >
             <span>{t.freeQuote}</span>
             <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -286,6 +287,21 @@ export function Header() {
             className="overflow-hidden border-t border-hairline bg-plaster lg:hidden"
           >
             <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
+              {logoAsset && (
+                <div className="mb-4 flex items-center justify-between gap-3 border-b border-hairline pb-4">
+                  <Image
+                    src={logoAsset.path}
+                    alt={logoAsset.alt || siteConfig.companyName}
+                    width={logoAsset.width}
+                    height={logoAsset.height}
+                    className="h-9 w-auto max-w-[144px] object-contain"
+                  />
+                  <span className="font-heading text-[10px] font-semibold uppercase tracking-[0.18em] text-bronze">
+                    {t.tagline}
+                  </span>
+                </div>
+              )}
+
               <nav
                 aria-label={t.mobileNavAria}
                 className="flex flex-col divide-y divide-hairline border-b border-hairline"

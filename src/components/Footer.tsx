@@ -89,35 +89,41 @@ export function Footer() {
             <div className="lg:col-span-4">
               <a
                 href="#top"
-                className="group inline-flex items-center gap-3.5"
+                className="group inline-flex flex-col items-start focus-visible:outline-none"
                 aria-label={t.backToTopAria}
               >
                 {logoAsset ? (
-                  <div className="flex h-10 items-center bg-plaster px-2.5 py-1">
-                    <Image
-                      src={logoAsset.path}
-                      alt={logoAsset.alt || siteConfig.companyName}
-                      width={logoAsset.width}
-                      height={logoAsset.height}
-                      className="h-8 w-auto max-w-[104px] object-contain"
-                    />
-                  </div>
-                ) : (
-                  <div className="relative flex h-10 w-10 shrink-0 items-center justify-center border border-bronze/65 bg-slate-arch/60 text-plaster">
-                    <span className="font-display-serif text-lg font-semibold tracking-[0.06em]">
-                      SP
+                  <>
+                    <div className="inline-flex items-center border border-bronze/35 bg-[#FAF9F6] px-4 py-2.5 shadow-[0_4px_20px_rgba(0,0,0,0.25)] transition-colors duration-300 group-hover:border-bronze">
+                      <Image
+                        src={logoAsset.path}
+                        alt={logoAsset.alt || siteConfig.companyName}
+                        width={logoAsset.width}
+                        height={logoAsset.height}
+                        className="h-10 w-auto max-w-[170px] object-contain"
+                      />
+                    </div>
+                    <span className="mt-3 block font-heading text-[10px] font-semibold uppercase tracking-[0.22em] text-bronze">
+                      {siteConfig.companyName} • {t.tagline}
                     </span>
+                  </>
+                ) : (
+                  <div className="inline-flex items-center gap-3.5">
+                    <div className="relative flex h-10 w-10 shrink-0 items-center justify-center border border-bronze/65 bg-slate-arch/60 text-plaster">
+                      <span className="font-display-serif text-lg font-semibold tracking-[0.06em]">
+                        SP
+                      </span>
+                    </div>
+                    <div>
+                      <span className="block font-heading text-sm font-semibold uppercase tracking-[0.18em] text-plaster transition-colors group-hover:text-bronze">
+                        {siteConfig.companyName}
+                      </span>
+                      <span className="block text-[10px] uppercase tracking-[0.22em] text-bronze">
+                        {t.tagline}
+                      </span>
+                    </div>
                   </div>
                 )}
-
-                <div>
-                  <span className="block font-heading text-sm font-semibold uppercase tracking-[0.18em] text-plaster transition-colors group-hover:text-bronze">
-                    {siteConfig.companyName}
-                  </span>
-                  <span className="block text-[10px] uppercase tracking-[0.22em] text-bronze">
-                    {t.tagline}
-                  </span>
-                </div>
               </a>
 
               <p className="mt-5 max-w-sm text-sm leading-relaxed text-plaster/70">

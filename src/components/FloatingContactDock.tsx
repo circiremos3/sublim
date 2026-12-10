@@ -75,8 +75,13 @@ export function FloatingContactDock() {
                 damping: 30,
                 mass: 0.8,
               }}
-              className="w-[310px] origin-bottom-right border border-bronze/40 bg-plaster/95 p-4 shadow-[0_24px_60px_-20px_rgba(20,22,25,0.32)] backdrop-blur-md"
+              className="w-[310px] origin-bottom-right overflow-hidden border border-bronze/40 bg-plaster/95 shadow-[0_24px_60px_-20px_rgba(20,22,25,0.32)] backdrop-blur-md"
             >
+              <div
+                aria-hidden="true"
+                className="brand-signature-bar h-[2px] w-full"
+              />
+              <div className="p-4">
               {/* En-tête */}
               <div className="flex items-start justify-between border-b border-hairline pb-3">
                 <div>
@@ -182,6 +187,7 @@ export function FloatingContactDock() {
                 >
                   {t.onlineQuoteShortcut}
                 </a>
+              </div>
               </div>
             </motion.div>
           )}

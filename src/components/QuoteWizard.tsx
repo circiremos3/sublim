@@ -593,7 +593,7 @@ export function QuoteWizard() {
               <ul className="mt-6 space-y-3.5 border-t border-hairline pt-5 text-sm text-anthracite">
                 {t.asideBullets.map((bullet) => (
                   <li key={bullet} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center border border-bronze/50 bg-stone-surface text-bronze">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center border border-brand-emerald/35 bg-brand-emerald-soft text-brand-emerald">
                       <Check className="h-3 w-3" />
                     </span>
                     <span>{bullet}</span>
@@ -636,7 +636,11 @@ export function QuoteWizard() {
 
           {/* Carte interactive du Wizard */}
           <div className="order-1 lg:order-2 lg:col-span-8">
-            <div className="border border-hairline bg-plaster shadow-[0_24px_64px_-32px_rgba(20,22,25,0.12)]">
+            <div className="overflow-hidden border border-hairline bg-plaster shadow-[0_24px_64px_-32px_rgba(20,22,25,0.12)]">
+              <div
+                aria-hidden="true"
+                className="brand-signature-bar h-[2px] w-full"
+              />
               {/* Barre de progression architecturale */}
               <div className="border-b border-hairline px-5 py-5 sm:px-8 sm:py-6">
                 <div className="flex flex-wrap items-center justify-between gap-3">
@@ -1198,7 +1202,7 @@ export function QuoteWizard() {
                                 }
                                 aria-label={t.areaSliderAria}
                                 style={{
-                                  background: `linear-gradient(to right, #B68D40 0%, #B68D40 ${sliderProgressPercent}%, #E5E0D8 ${sliderProgressPercent}%, #E5E0D8 100%)`,
+                                  background: `linear-gradient(to right, #C4922E 0%, #C4922E ${sliderProgressPercent}%, #E5E0D8 ${sliderProgressPercent}%, #E5E0D8 100%)`,
                                 }}
                                 className="h-1.5 w-full cursor-pointer appearance-none rounded-none accent-bronze [&::-moz-range-thumb]:h-5 [&::-moz-range-thumb]:w-5 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-2 [&::-moz-range-thumb]:border-bronze [&::-moz-range-thumb]:bg-anthracite [&::-webkit-slider-thumb]:h-5 [&::-webkit-slider-thumb]:w-5 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:border-2 [&::-webkit-slider-thumb]:border-bronze [&::-webkit-slider-thumb]:bg-anthracite [&::-webkit-slider-thumb]:shadow-sm"
                               />
@@ -1421,7 +1425,7 @@ export function QuoteWizard() {
                                 className="block text-xs font-semibold uppercase tracking-[0.14em] text-anthracite"
                               >
                                 {t.fullNameLabel}{" "}
-                                <span className="text-bronze">*</span>
+                                <span className="text-brand-crimson">*</span>
                               </label>
                               <input
                                 id="quote-fullname"
@@ -1443,12 +1447,12 @@ export function QuoteWizard() {
                                 aria-invalid={Boolean(fullNameErrorText)}
                                 className={`mt-2 w-full border bg-plaster px-4 py-3 text-sm text-anthracite placeholder:text-muted/65 transition-colors focus:border-bronze focus:outline-none ${
                                   fullNameErrorText
-                                    ? "border-red-600/80"
+                                    ? "border-brand-crimson/75"
                                     : "border-hairline"
                                 }`}
                               />
                               {fullNameErrorText && (
-                                <p className="mt-1.5 text-xs text-red-700">
+                                <p className="mt-1.5 text-xs text-brand-crimson">
                                   {fullNameErrorText}
                                 </p>
                               )}
@@ -1460,7 +1464,7 @@ export function QuoteWizard() {
                                 className="block text-xs font-semibold uppercase tracking-[0.14em] text-anthracite"
                               >
                                 {t.phoneLabel}{" "}
-                                <span className="text-bronze">*</span>
+                                <span className="text-brand-crimson">*</span>
                               </label>
                               <input
                                 id="quote-phone"
@@ -1482,12 +1486,12 @@ export function QuoteWizard() {
                                 aria-invalid={Boolean(phoneErrorText)}
                                 className={`mt-2 w-full border bg-plaster px-4 py-3 text-sm text-anthracite placeholder:text-muted/65 transition-colors focus:border-bronze focus:outline-none ${
                                   phoneErrorText
-                                    ? "border-red-600/80"
+                                    ? "border-brand-crimson/75"
                                     : "border-hairline"
                                 }`}
                               />
                               {phoneErrorText && (
-                                <p className="mt-1.5 text-xs text-red-700">
+                                <p className="mt-1.5 text-xs text-brand-crimson">
                                   {phoneErrorText}
                                 </p>
                               )}
@@ -1523,12 +1527,12 @@ export function QuoteWizard() {
                               aria-invalid={Boolean(emailErrorText)}
                               className={`mt-2 w-full border bg-plaster px-4 py-3 text-sm text-anthracite placeholder:text-muted/65 transition-colors focus:border-bronze focus:outline-none ${
                                 emailErrorText
-                                  ? "border-red-600/80"
+                                  ? "border-brand-crimson/75"
                                   : "border-hairline"
                               }`}
                             />
                             {emailErrorText && (
-                              <p className="mt-1.5 text-xs text-red-700">
+                              <p className="mt-1.5 text-xs text-brand-crimson">
                                 {emailErrorText}
                               </p>
                             )}
@@ -1608,7 +1612,7 @@ export function QuoteWizard() {
                       {stepErrorText && (
                         <div
                           role="alert"
-                          className="mt-5 border-l-2 border-red-700 bg-red-50/70 px-4 py-3 text-xs font-medium text-red-800"
+                          className="mt-5 border border-brand-crimson/35 border-l-2 border-l-brand-crimson bg-brand-crimson-soft px-4 py-3 text-xs font-medium text-brand-crimson"
                         >
                           {stepErrorText}
                         </div>

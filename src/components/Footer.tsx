@@ -17,7 +17,7 @@ import {
 import { useLanguage } from "@/context/LanguageContext";
 import { getTranslations } from "@/data/translations";
 import { getServices } from "@/data/services";
-import { SITE_LOGO, type SiteVisualAsset } from "@/data/projects";
+import { SITE_LOGO_DARK, type SiteVisualAsset } from "@/data/projects";
 import {
   buildQuickMailtoUrl,
   buildQuickWhatsAppUrl,
@@ -70,7 +70,7 @@ export function Footer() {
   const hoursSummary = getHoursSummary(locale);
   const weekendHours = getWeekendHours(locale);
 
-  const logoAsset: SiteVisualAsset | null = SITE_LOGO;
+  const darkLogoAsset: SiteVisualAsset | null = SITE_LOGO_DARK;
   const whatsappUrl = buildQuickWhatsAppUrl(locale);
   const mailtoUrl = buildQuickMailtoUrl(locale);
 
@@ -82,8 +82,10 @@ export function Footer() {
 
   return (
     <>
-      <footer className="border-t border-hairline-dark bg-anthracite pb-28 pt-16 text-plaster sm:pt-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <footer className="bg-anthracite text-plaster">
+        <div aria-hidden="true" className="brand-signature-bar h-[2px] w-full" />
+
+        <div className="mx-auto max-w-7xl px-4 pb-28 pt-16 sm:px-6 sm:pt-20 lg:px-8">
           <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
             {/* Brand column */}
             <div className="lg:col-span-4">
@@ -92,17 +94,15 @@ export function Footer() {
                 className="group inline-flex flex-col items-start focus-visible:outline-none"
                 aria-label={t.backToTopAria}
               >
-                {logoAsset ? (
+                {darkLogoAsset ? (
                   <>
-                    <div className="inline-flex items-center border border-bronze/35 bg-[#FAF9F6] px-4 py-2.5 shadow-[0_4px_20px_rgba(0,0,0,0.25)] transition-colors duration-300 group-hover:border-bronze">
-                      <Image
-                        src={logoAsset.path}
-                        alt={logoAsset.alt || siteConfig.companyName}
-                        width={logoAsset.width}
-                        height={logoAsset.height}
-                        className="h-10 w-auto max-w-[170px] object-contain"
-                      />
-                    </div>
+                    <Image
+                      src={darkLogoAsset.path}
+                      alt={darkLogoAsset.alt || siteConfig.companyName}
+                      width={darkLogoAsset.width}
+                      height={darkLogoAsset.height}
+                      className="h-10 w-auto max-w-[168px] object-contain transition-opacity duration-300 group-hover:opacity-90"
+                    />
                     <span className="mt-3 block font-heading text-[10px] font-semibold uppercase tracking-[0.22em] text-bronze">
                       {siteConfig.companyName} • {t.tagline}
                     </span>

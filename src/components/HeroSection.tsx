@@ -80,8 +80,12 @@ export function HeroSection() {
             className="lg:col-span-7"
           >
             {/* Eyebrow badge */}
-            <div className="mb-6 inline-flex items-center gap-3 border border-hairline bg-stone-surface/75 px-3.5 py-1.5">
-              <span aria-hidden="true" className="h-px w-6 bg-bronze" />
+            <div className="mb-6 inline-flex items-center gap-2.5 border border-hairline bg-stone-surface/75 px-3.5 py-1.5">
+              <span
+                aria-hidden="true"
+                className="h-1.5 w-1.5 rounded-full bg-brand-crimson"
+              />
+              <span aria-hidden="true" className="h-px w-5 bg-bronze" />
               <span className="font-heading text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-arch sm:text-[11px]">
                 {t.eyebrow}
               </span>
@@ -225,7 +229,11 @@ export function HeroSection() {
               )}
 
               {/* Top-left subtle architectural tag */}
-              <div className="absolute left-4 top-4 border border-plaster/20 bg-anthracite/75 px-3 py-1.5 backdrop-blur-sm">
+              <div className="absolute left-4 top-4 inline-flex items-center gap-2 border border-plaster/20 bg-anthracite/75 px-3 py-1.5 backdrop-blur-sm">
+                <span
+                  aria-hidden="true"
+                  className="h-1.5 w-1.5 rounded-full bg-brand-crimson"
+                />
                 <span className="font-heading text-[10px] font-medium uppercase tracking-[0.2em] text-plaster/90">
                   {t.imageTopBadge}
                 </span>

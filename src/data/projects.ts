@@ -53,13 +53,24 @@ export interface BeforeAfterPair {
 }
 
 /**
- * Logo officiel SUBLIM' PEINTURE (PNG transparent haute définition recadré 832×324).
+ * Logo officiel modernisé SUBLIM' PEINTURE (SVG vectoriel haute précision 224×80).
+ * L'archive originale reste conservée dans `/images/scraped/logo.png`.
  */
 export const SITE_LOGO: SiteVisualAsset | null = {
-  path: "/images/scraped/logo.png",
-  width: 832,
-  height: 324,
-  alt: "Logo officiel SUBLIM' PEINTURE — Annecy",
+  path: "/images/brand/logo-modern.svg",
+  width: 224,
+  height: 80,
+  alt: "Logo SUBLIM' PEINTURE — Annecy",
+};
+
+/**
+ * Déclinaison sombre du logo modernisé destinée aux fonds Anthracite (#141619).
+ */
+export const SITE_LOGO_DARK: SiteVisualAsset = {
+  path: "/images/brand/logo-modern-dark.svg",
+  width: 224,
+  height: 80,
+  alt: "Logo SUBLIM' PEINTURE — Annecy",
 };
 
 /**

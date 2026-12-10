@@ -92,8 +92,12 @@ export function BeforeAfterSlider({ pair }: BeforeAfterSliderProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* En-tête éditorial */}
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-bronze">
-            {t.eyebrow}
+          <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-bronze">
+            <span
+              aria-hidden="true"
+              className="h-1.5 w-1.5 rounded-full bg-brand-crimson"
+            />
+            <span>{t.eyebrow}</span>
           </p>
           <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-anthracite sm:text-4xl lg:text-[2.75rem] lg:leading-[1.12]">
             {t.heading}
@@ -186,7 +190,7 @@ export function BeforeAfterSlider({ pair }: BeforeAfterSliderProps) {
                 >
                   <span
                     aria-hidden="true"
-                    className="h-1.5 w-1.5 rounded-full bg-bronze"
+                    className="h-1.5 w-1.5 rounded-full bg-brand-emerald"
                   />
                   <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-plaster">
                     {afterLabel}

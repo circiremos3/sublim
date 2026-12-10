@@ -136,8 +136,12 @@ export function AboutSection() {
             }}
             className="lg:col-span-7"
           >
-            <div className="mb-4 flex items-center gap-3">
-              <span aria-hidden="true" className="h-px w-8 bg-bronze" />
+            <div className="mb-4 flex items-center gap-2.5">
+              <span
+                aria-hidden="true"
+                className="h-1.5 w-1.5 rounded-full bg-brand-crimson"
+              />
+              <span aria-hidden="true" className="h-px w-6 bg-bronze" />
               <span className="font-heading text-[11px] font-semibold uppercase tracking-[0.22em] text-bronze">
                 {t.eyebrow}
               </span>
@@ -148,6 +152,11 @@ export function AboutSection() {
               <span className="italic text-bronze">{t.headingAccent}</span>
               {t.headingAfter}
             </h2>
+
+            <div
+              aria-hidden="true"
+              className="brand-signature-bar mt-5 h-[2px] w-12"
+            />
 
             <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted sm:text-base sm:leading-[1.75]">
               <p>
@@ -180,7 +189,11 @@ export function AboutSection() {
                     className="group border-b border-r border-hairline bg-stone-surface/35 p-6 transition-colors duration-300 hover:bg-stone-surface/75"
                   >
                     <div className="flex items-center justify-between">
-                      <span className="font-display-serif text-xl font-medium text-bronze">
+                      <span
+                        className={`font-display-serif text-xl font-medium ${
+                          idx === 3 ? "text-brand-emerald" : "text-bronze"
+                        }`}
+                      >
                         {pillar.index}
                       </span>
                       <Icon

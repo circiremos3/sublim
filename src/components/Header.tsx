@@ -75,6 +75,8 @@ export function Header() {
         scrolled ? "shadow-[0_6px_30px_rgba(20,22,25,0.06)]" : ""
       }`}
     >
+      <div aria-hidden="true" className="brand-signature-bar h-[2px] w-full" />
+
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-anthracite focus:px-4 focus:py-2 focus:text-xs focus:font-heading focus:uppercase focus:tracking-widest focus:text-plaster"
@@ -245,7 +247,7 @@ export function Header() {
             rel="noopener noreferrer"
             aria-label={t.whatsappAria}
             title={t.whatsappTitle}
-            className="inline-flex h-9 w-9 items-center justify-center border border-[#1D9A54]/30 bg-[#1D9A54]/10 text-[#1D9A54] transition-all duration-300 hover:border-[#1D9A54] hover:bg-[#1D9A54] hover:text-white xl:h-10 xl:w-10"
+            className="inline-flex h-9 w-9 items-center justify-center border border-brand-emerald/35 bg-brand-emerald-soft text-brand-emerald transition-all duration-300 hover:border-brand-emerald hover:bg-brand-emerald hover:text-white xl:h-10 xl:w-10"
           >
             <WhatsAppIcon className="h-4 w-4 xl:h-[18px] xl:w-[18px]" />
           </a>

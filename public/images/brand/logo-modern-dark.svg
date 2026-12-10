@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 80" width="224" height="80" role="img" aria-label="SUBLIM' PEINTURE">
+  <defs>
+    <!-- Modernized geometric 'P' emblem (Alpine Emerald calibrated for dark anthracite) -->
+    <path
+      id="emblem-p-dark"
+      fill-rule="evenodd"
+      d="M 25 22 L 47.5 22 C 60.2 22 68.5 29.3 68.5 39.2 C 68.5 49.1 60.2 56.4 47.5 56.4 L 38 56.4 L 38 75 L 25 75 Z M 38 32.6 L 46.8 32.6 C 52.2 32.6 55.6 35.2 55.6 39.2 C 55.6 43.2 52.2 45.8 46.8 45.8 L 38 45.8 Z"
+    />
+    <!-- Modernized geometric 'S' emblem (Heritage Crimson) -->
+    <path
+      id="emblem-s-dark"
+      d="M 45.5 16.5 C 43.2 9.4 36.2 5 25.8 5 C 13.8 5 5.6 11.4 5.6 20.6 C 5.6 28.8 11.4 33.4 22.8 35.8 L 28.4 37 C 34.4 38.3 36.8 40 36.8 42.9 C 36.8 46.2 33.2 48.4 26.8 48.4 C 19.8 48.4 15.8 45.7 14.8 40.5 L 3.8 41.6 C 5.5 51.8 13.8 57.6 26.8 57.6 C 40.2 57.6 48.8 51.1 48.8 41.4 C 48.8 33.1 43.3 28.4 31.2 25.8 L 25.5 24.6 C 19.8 23.4 17.4 21.8 17.4 19.2 C 17.4 16.1 20.6 14.1 25.8 14.1 C 31.5 14.1 34.6 16.2 35.6 19.8 Z"
+    />
+    <clipPath id="clip-emblem-p-dark">
+      <use href="#emblem-p-dark" />
+    </clipPath>
+  </defs>
+
+  <!-- Interlocking S + P Heritage Emblem -->
+  <g>
+    <use href="#emblem-p-dark" fill="#279A58" />
+    <use href="#emblem-s-dark" fill="#D9443B" />
+    <!-- Exact mathematical intersection S ∩ P in Warm Architectural Gold -->
+    <use href="#emblem-s-dark" fill="#E0AF35" clip-path="url(#clip-emblem-p-dark)" />
+  </g>
+
+  <!-- Architectural Wordmark (Warm Plaster + Luminous Gold on Dark Anthracite) -->
+  <g>
+    <text
+      x="82"
+      y="36"
+      font-family="'Plus Jakarta Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+      font-size="27.5"
+      font-weight="700"
+      letter-spacing="3.4"
+      fill="#FAF9F6"
+    >SUBLIM<tspan fill="#D9443B">'</tspan></text>
+
+    <!-- 3-Pigment Swiss Heritage Micro-Bar aligned flush with wordmark -->
+    <rect x="83" y="44.5" width="18" height="2" fill="#D9443B" />
+    <rect x="101" y="44.5" width="18" height="2" fill="#E0AF35" />
+    <rect x="119" y="44.5" width="18" height="2" fill="#279A58" />
+    <rect x="141" y="45" width="70" height="1" fill="#FAF9F6" fill-opacity="0.2" />
+
+    <text
+      x="83"
+      y="67"
+      font-family="'Plus Jakarta Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+      font-size="16"
+      font-weight="600"
+      letter-spacing="7.2"
+      fill="#D4A024"
+    >PEINTURE</text>
+  </g>
+</svg>

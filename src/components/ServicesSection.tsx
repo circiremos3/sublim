@@ -82,8 +82,12 @@ export function ServicesSection() {
           className="flex flex-col justify-between gap-6 border-b border-hairline pb-10 lg:flex-row lg:items-end"
         >
           <div className="max-w-2xl">
-            <div className="mb-4 flex items-center gap-3">
-              <span aria-hidden="true" className="h-px w-8 bg-bronze" />
+            <div className="mb-4 flex items-center gap-2.5">
+              <span
+                aria-hidden="true"
+                className="h-1.5 w-1.5 rounded-full bg-brand-crimson"
+              />
+              <span aria-hidden="true" className="h-px w-6 bg-bronze" />
               <span className="font-heading text-[11px] font-semibold uppercase tracking-[0.22em] text-bronze">
                 {t.eyebrow}
               </span>
@@ -91,6 +95,10 @@ export function ServicesSection() {
             <h2 className="font-display-serif text-3xl font-medium leading-[1.1] text-anthracite sm:text-4xl lg:text-[2.85rem]">
               {t.heading}
             </h2>
+            <div
+              aria-hidden="true"
+              className="brand-signature-bar mt-5 h-[2px] w-12"
+            />
           </div>
 
           <p className="max-w-md text-sm leading-relaxed text-muted sm:text-base">
@@ -124,7 +132,7 @@ export function ServicesSection() {
                   delay: idx * 0.06,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className={`group flex flex-col justify-between border border-hairline bg-stone-surface/40 p-7 transition-all duration-300 hover:border-bronze/70 hover:bg-plaster hover:shadow-[0_14px_40px_rgba(20,22,25,0.05)] sm:p-8 ${colSpanClass}`}
+                className={`group flex flex-col justify-between border border-hairline bg-stone-surface/40 p-7 transition-all duration-300 hover:border-bronze/60 hover:bg-plaster hover:shadow-[0_14px_40px_rgba(20,22,25,0.05)] sm:p-8 ${colSpanClass}`}
               >
                 <div>
                   {/* Index + icon + badge */}
@@ -187,7 +195,7 @@ export function ServicesSection() {
                       href={whatsappHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 border border-whatsapp bg-whatsapp px-3.5 py-2.5 font-heading text-[11px] font-semibold uppercase tracking-[0.11em] text-white transition-colors duration-300 hover:border-whatsapp-hover hover:bg-whatsapp-hover"
+                      className="inline-flex items-center justify-center gap-2 border border-brand-emerald/40 bg-brand-emerald-soft px-3.5 py-2.5 font-heading text-[11px] font-semibold uppercase tracking-[0.11em] text-whatsapp-hover transition-colors duration-300 hover:border-brand-emerald hover:bg-brand-emerald hover:text-white"
                     >
                       <WhatsAppIcon className="h-3.5 w-3.5 shrink-0" />
                       <span>{t.whatsappBtn}</span>

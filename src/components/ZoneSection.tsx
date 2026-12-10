@@ -42,8 +42,12 @@ export function ZoneSection() {
           className="flex flex-col justify-between gap-6 border-b border-hairline pb-10 lg:flex-row lg:items-end"
         >
           <div className="max-w-2xl">
-            <div className="mb-4 flex items-center gap-3">
-              <span aria-hidden="true" className="h-px w-8 bg-bronze" />
+            <div className="mb-4 flex items-center gap-2.5">
+              <span
+                aria-hidden="true"
+                className="h-1.5 w-1.5 rounded-full bg-brand-crimson"
+              />
+              <span aria-hidden="true" className="h-px w-6 bg-bronze" />
               <span className="font-heading text-[11px] font-semibold uppercase tracking-[0.22em] text-bronze">
                 {t.eyebrow}
               </span>
@@ -51,6 +55,10 @@ export function ZoneSection() {
             <h2 className="font-display-serif text-3xl font-medium leading-[1.1] text-anthracite sm:text-4xl lg:text-[2.85rem]">
               {t.heading}
             </h2>
+            <div
+              aria-hidden="true"
+              className="brand-signature-bar mt-5 h-[2px] w-12"
+            />
           </div>
 
           <p className="max-w-md text-sm leading-relaxed text-muted sm:text-base">
@@ -114,7 +122,9 @@ export function ZoneSection() {
             </div>
 
             {/* Headquarters, Hours & Phone card */}
-            <div className="border border-anthracite bg-anthracite p-7 text-plaster sm:p-8">
+            <div className="overflow-hidden border border-anthracite bg-anthracite text-plaster">
+              <div aria-hidden="true" className="brand-signature-bar h-[2px] w-full" />
+              <div className="p-7 sm:p-8">
               <p className="font-heading text-[10px] font-semibold uppercase tracking-[0.22em] text-bronze">
                 {t.hqEyebrow}
               </p>
@@ -165,6 +175,7 @@ export function ZoneSection() {
                 <span>{t.openMapsBtn}</span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
+              </div>
             </div>
           </motion.div>
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SUBLIM' PEINTURE">
+  <defs>
+    <path
+      id="fav-p"
+      fill-rule="evenodd"
+      d="M 25 22 L 47.5 22 C 60.2 22 68.5 29.3 68.5 39.2 C 68.5 49.1 60.2 56.4 47.5 56.4 L 38 56.4 L 38 75 L 25 75 Z M 38 32.6 L 46.8 32.6 C 52.2 32.6 55.6 35.2 55.6 39.2 C 55.6 43.2 52.2 45.8 46.8 45.8 L 38 45.8 Z"
+    />
+    <path
+      id="fav-s"
+      d="M 45.5 16.5 C 43.2 9.4 36.2 5 25.8 5 C 13.8 5 5.6 11.4 5.6 20.6 C 5.6 28.8 11.4 33.4 22.8 35.8 L 28.4 37 C 34.4 38.3 36.8 40 36.8 42.9 C 36.8 46.2 33.2 48.4 26.8 48.4 C 19.8 48.4 15.8 45.7 14.8 40.5 L 3.8 41.6 C 5.5 51.8 13.8 57.6 26.8 57.6 C 40.2 57.6 48.8 51.1 48.8 41.4 C 48.8 33.1 43.3 28.4 31.2 25.8 L 25.5 24.6 C 19.8 23.4 17.4 21.8 17.4 19.2 C 17.4 16.1 20.6 14.1 25.8 14.1 C 31.5 14.1 34.6 16.2 35.6 19.8 Z"
+    />
+    <clipPath id="clip-fav-p">
+      <use href="#fav-p" />
+    </clipPath>
+  </defs>
+
+  <!-- Warm Plaster tile with fine Warm Gold architectural border -->
+  <rect width="64" height="64" rx="6" fill="#FAF9F6" />
+  <rect x="2.5" y="2.5" width="59" height="59" rx="4" fill="none" stroke="#C4922E" stroke-width="1.5" stroke-opacity="0.72" />
+
+  <!-- Optically centered modernized interlocking S + P emblem -->
+  <g transform="translate(8.5, 6.0) scale(0.65)">
+    <use href="#fav-p" fill="#1E8449" />
+    <use href="#fav-s" fill="#C4342B" />
+    <use href="#fav-s" fill="#D4A024" clip-path="url(#clip-fav-p)" />
+  </g>
+</svg>

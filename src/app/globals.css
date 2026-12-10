@@ -1,19 +1,26 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Palette Quiet Luxury / Architecture Alpine */
+  /* Palette Quiet Luxury / Architecture Alpine harmonisée au logo SUBLIM' PEINTURE */
   --color-plaster: #FAF9F6;
   --color-stone-surface: #F2EFE9;
   --color-surface: #F2EFE9;
   --color-anthracite: #141619;
-  --color-bronze: #B68D40;
-  --color-bronze-hover: #9E7832;
   --color-slate-arch: #2C3539;
-  --color-whatsapp: #1D9A54;
-  --color-whatsapp-hover: #168044;
   --color-hairline: #E5E0D8;
   --color-hairline-dark: rgba(250, 249, 246, 0.14);
   --color-muted: #5C6268;
+
+  /* Pigments héritage du logo modernisé : Or chaud, Émeraude alpin & Carmin subtil */
+  --color-bronze: #C4922E;
+  --color-bronze-hover: #A6781E;
+  --color-whatsapp: #1E8449;
+  --color-whatsapp-hover: #176B3A;
+  --color-brand-emerald: #1E8449;
+  --color-brand-emerald-soft: #EDF6F0;
+  --color-brand-crimson: #B8332A;
+  --color-brand-crimson-hover: #962720;
+  --color-brand-crimson-soft: #FDF2F1;
 
   /* Typographie */
   --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
@@ -26,11 +33,16 @@
   --bg-surface: #F2EFE9;
   --text-anthracite: #141619;
   --text-muted: #5C6268;
-  --accent-bronze: #B68D40;
-  --accent-bronze-hover: #9E7832;
   --surface-slate: #2C3539;
-  --accent-whatsapp: #1D9A54;
-  --accent-whatsapp-hover: #168044;
+  --accent-bronze: #C4922E;
+  --accent-bronze-hover: #A6781E;
+  --accent-whatsapp: #1E8449;
+  --accent-whatsapp-hover: #176B3A;
+  --brand-emerald: #1E8449;
+  --brand-emerald-soft: #EDF6F0;
+  --brand-crimson: #B8332A;
+  --brand-crimson-hover: #962720;
+  --brand-crimson-soft: #FDF2F1;
   --border-hairline: #E5E0D8;
   --border-hairline-dark: rgba(250, 249, 246, 0.14);
 }
@@ -63,7 +75,7 @@
   }
 
   ::selection {
-    background-color: rgba(182, 141, 64, 0.24);
+    background-color: rgba(196, 146, 46, 0.24);
     color: #141619;
   }
 
@@ -88,6 +100,11 @@
 
 .font-display-serif {
   font-family: var(--font-serif);
+}
+
+/* Signature chromatique fine 2px harmonisée au logo SUBLIM' PEINTURE */
+.brand-signature-bar {
+  background: linear-gradient(90deg, #B8332A 0%, #C4922E 50%, #1E8449 100%);
 }
 
 /* Scrollbar discrète */
